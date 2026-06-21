@@ -38,6 +38,11 @@ Whether you're tracking monthly expenses, monitoring savings, or analyzing spend
 ![Dashboard](./screenshots/dashboard.png)
 
 ---
+## Dashboard
+
+![Dashboard](./screenshots/dashboard_2.png)
+
+---
 
 ## Analytics
 
